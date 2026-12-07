@@ -12,7 +12,7 @@ WORKDIR /app
 COPY . .
 COPY ./config/config.example.js ./config/config.js
 
-RUN apk add --upgrade --no-cache python3 make g++
+RUN apk add --upgrade --no-cache python3 make g++ gcompat
 RUN npm install
 RUN npm run build
 
