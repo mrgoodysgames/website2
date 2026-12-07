@@ -17,7 +17,7 @@
     "games": "node ./scripts/games.js",
     "thumbnails": "tsx ./scripts/thumbnails.ts",
     "fetch-adblock": "node ./scripts/fetch-adblock.js",
-    "prepare": "husky"
+    "prepare": "husky || true"
   },
   "lint-staged": {
     "*": "prettier --ignore-unknown --write"
